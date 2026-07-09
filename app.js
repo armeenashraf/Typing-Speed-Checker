@@ -42,3 +42,8 @@ document.addEventListener('copy' , (e)=>{
         icon: 'error' 
     })
 })
+
+function nextSentence(){
+    let txt = texts[Math.floor(Math.random() * texts.length)];
+document.getElementById('text').innerText = txt;
+}
