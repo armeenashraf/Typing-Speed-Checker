@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="box">
+        <h2><span>T</span>yping <span>S</span>peed <span>T</span>ester</h2>
+        <p id="text"></p>
+        <textarea placeholder="Start Typing Here.." oninput="startTimer()" id="input"></textarea>
+        <br>
+        <button onclick="checkspeed()">Check Speed</button>
+        <p id="result"></p>
+    </div>
+
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
