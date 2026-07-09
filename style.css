@@ -7,7 +7,9 @@ body{
     color:white;
     background-color:black;
 }
-
+#result{
+    color:white;
+}
 .box{
     background-color:rgb(46, 45, 45);
     text-align:center;
