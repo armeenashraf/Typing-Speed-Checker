@@ -46,6 +46,7 @@ document.addEventListener('copy' , (e)=>{
 function nextSentence(){
     let txt = texts[Math.floor(Math.random() * texts.length)];
 document.getElementById('text').innerText = txt;
-  document.getElementById('input').innerText = '';
+  document.getElementById('input').value = '';
+  document.getElementByid('result').innerText = '';
   start = null
 }
